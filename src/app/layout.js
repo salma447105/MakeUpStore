@@ -1,6 +1,9 @@
+
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import ButtonAppBar from "./componets/appBarMui";
+import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
+import Link from "next/link";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -20,6 +23,25 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        {/* <AppRouterCacheProvider>
+        <ButtonAppBar></ButtonAppBar>
+        </AppRouterCacheProvider> */}
+        <nav justify="center" align="center" width="100%" dir="column" background="grey">
+          <ul>
+            <li>
+              <Link href="/">Home</Link>
+            </li>
+            <li>
+              <Link href="/about">About</Link>
+            </li>
+            <li>
+              <Link href="/users">Users</Link>
+            </li>
+            <li>
+              <Link href="/products">Products</Link>
+            </li>
+          </ul>
+        </nav>
         {children}
       </body>
     </html>
