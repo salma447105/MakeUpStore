@@ -1,0 +1,22 @@
+export let reviews = [
+    {id: 1, text: "This Maybelline foundation gives me flawless coverage all day without feeling heavy!"},
+    {id: 2, text: "The Fit Me matte powder is perfect for my oily skin - no shine for hours!"},
+    {id: 3, text: "SuperStay liquid lipstick lasts through meals and drinks without fading"},
+    {id: 4, text: "The Falsies mascara gives me dramatic volume without clumping"},
+    {id: 5, text: "Great color payoff with the Color Sensational lipsticks - very pigmented"},
+    {id: 6, text: "The Instant Age Rewind concealer covers dark circles perfectly"},
+    {id: 7, text: "Master Precise eyeliner has the perfect tip for sharp wings"},
+    {id: 8, text: "Dream Fresh BB cream gives me just the right amount of coverage for everyday"},
+    {id: 9, text: "The Blushed Nudes eyeshadow palette has beautiful everyday shades"},
+    {id: 10, text: "Great drugstore find - comparable to high-end brands at half the price"},
+    {id: 11, text: "The lip liner glides on smoothly and doesn't tug on lips"},
+    {id: 12, text: "Perfect for sensitive skin - no breakouts or irritation"},
+    {id: 13, text: "The eyebrow pencil helps me achieve natural-looking filled brows"},
+    {id: 14, text: "Lasts all day without needing touch-ups - my go-to work makeup"},
+    {id: 15, text: "The foundation shade range is impressive and matches my skin tone perfectly"},
+    {id: 16, text: "Doesn't settle into fine lines - looks fresh all day long"},
+    {id: 17, text: "Easy to apply and blend - great for makeup beginners"},
+    {id: 18, text: "The waterproof formula actually stays put through sweat and humidity"},
+    {id: 19, text: "Packaging is sturdy and travel-friendly - doesn't break in my bag"},
+    {id: 20, text: "Excellent value for money - performs better than many luxury brands"}
+];
